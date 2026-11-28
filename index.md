@@ -1,16 +1,21 @@
+---
+pageClass: resume-page
+---
 
-**个人简介**
+<section class="resume-section">
 
-<div style="display:flex;align-items:center;gap:24px">
-  <img src="./assets/大学计算机讲师肖像.png" alt="陈德个人照片" style="width:120px;flex-shrink:0;border-radius:8px;object-fit:cover;aspect-ratio:3/4">
-  <p style="flex:1;margin:0">陈德，武汉理工大学计算机科学与技术专业硕士，现任武汉工商学院计算机专业专任教师。</p>
-</div>
+## 教学与课程建设
 
-## 教学与课程
+<article class="resume-card">
 
 ### 软件开发综合项目实训
 
-**计算机科学与技术专业 · 64 学时 · 2 个教学班 · 2026—2027 学年第一学期**
+<ul class="resume-meta" aria-label="课程信息">
+  <li>2026—2027 学年第一学期</li>
+  <li>64 学时</li>
+  <li>2 个教学班</li>
+  <!-- <li>计算机科学与技术专业</li> -->
+</ul>
 
 独立承担课程重构、授课与项目指导。以完整的软件项目为主线，将 AI 辅助开发融入需求分析、系统设计、编码、测试和交付。
 
@@ -35,9 +40,18 @@
 - 独立编写并上线电子教材，包含 6 个实践篇章和 1 个 AI 拓展专题，配套 4 类共 16 个分级项目选题、11 套工程文档与任务模板、25 级计科课堂笔记及分阶段示范代码。[在线电子教材](https://project-ai.chende.top/)
 - 发布面向学生的 9 步实战指南，覆盖环境与模型配置、需求与原型设计、里程碑开发、测试留证、答辩和报告撰写。[《AI软件开发实训全流程攻略》](https://mp.weixin.qq.com/s/BRb6PdlV_s9BBAefmck2fw)
 
+</article>
+
+<article class="resume-card">
+
 ### Java Web 开发技术
 
-**计算机科学与技术专业 · 48 学时（含 16 学时实验） · 1 个教学班 · 2025—2026 学年第二学期**
+<ul class="resume-meta" aria-label="课程信息">
+  <li>2025—2026 学年第二学期</li>
+  <li>48 学时（含 16 学时实验）</li>
+  <li>1 个教学班</li>
+  <li>计算机科学与技术专业</li>
+</ul>
 
 承担课程授课与实验指导，以用户认证、学生信息和图书管理为案例，按 Web 基础、框架开发和综合实践组织教学。课堂穿插回顾 Java 面向对象基础，帮助基础较薄弱的学生衔接 Web 开发实验。
 
@@ -56,13 +70,43 @@
 - **示例工程** [Servlet 基础](https://gitee.com/javaweb-dev-tech/course-demo-servlet) · [SpringBoot 入门](https://gitee.com/javaweb-dev-tech/course-demo)
 - **实验模板** [实验 1 · 环境与 AI 助手](https://gitee.com/javaweb-dev-tech/lab1) · [实验 2-1 · 用户认证](https://gitee.com/javaweb-dev-tech/lab2_1) · [实验 2-2 · AI 辅助开发与学习](https://gitee.com/javaweb-dev-tech/lab2_2) · [实验 3-1 · 图书管理系统重构](https://gitee.com/javaweb-dev-tech/lab3_1) · [实验 5 · 模拟测评](https://gitee.com/javaweb-dev-tech/lab5)
 
+</article>
+
+<article class="resume-card">
+
 ### 移动应用开发
 
-**48 学时 · 2 个教学班 · 2024—2025 学年第一学期**
+<ul class="resume-meta" aria-label="课程信息">
+  <li>2024—2025 学年第一学期</li>
+  <li>48 学时</li>
+  <li>2 个教学班</li>
+</ul>
 
 讲授 Android 应用开发基础，涵盖界面布局、列表控件、页面跳转和本地数据存储。将教材中的核心示例整合为一个 Android 工程，供课堂演示和学生练习。[课程示例工程](https://gitee.com/WTBU_CS/mobile_dev_code)
 
+</article>
+
+</section>
+
+<section class="resume-section">
+
+## 研究与技术方向
+
+<div class="resume-card">
+
+- 在**教育智能体与个性化学习**方向，探索基于学习者画像的多智能体协作，将学科知识、教学设计和学习评价融入个性化学习资源生成，关注 RAG 的内容准确性与学习效果评估。
+- 在**AI 编程与过程性评价**方向，探索如何结合对话、代码验收和阶段成果，评价学生在 AI 辅助开发中的任务拆解、代码理解和测试验证能力。
+- 在**模型应用与部署**方面，有大模型 API 接入、工具调用、RAG 应用实践，以及基于 vLLM 和华为昇腾的本地推理部署与并发测试经验。
+
+</div>
+
+</section>
+
+<section class="resume-section">
+
 ## 代表项目
+
+<article class="resume-card resume-project">
 
 ### CourseMind 课灵｜AI 编程教学工作台
 
@@ -74,17 +118,43 @@
 
 制定后续学情分析方案，计划将课程目标和知识点与任务关联，并结合对话与提交材料分析学生的学习过程。
 
+</article>
+
+</section>
+
+<section class="resume-section">
+
 ## 竞赛指导
 
-**2026 年第十五届“中国软件杯”大学生软件设计大赛校赛 · 指导教师**
+<div class="resume-card">
 
-- **校赛二等奖** · A5「景区导览服务 AI 数字人」
-- **校赛三等奖** · A3「基于大模型的个性化资源生成与学习多智能体系统开发」
+### 2026 年第十五届“中国软件杯”大学生软件设计大赛校赛
+
+<p class="resume-award-role">指导教师</p>
+
+<ul class="resume-awards">
+  <li><strong>校赛二等奖</strong><span>A5「景区导览服务 AI 数字人」</span></li>
+  <li><strong>校赛三等奖</strong><span>A3「基于大模型的个性化资源生成与学习多智能体系统开发」</span></li>
+</ul>
+
+</div>
+
+</section>
+
+<section class="resume-section">
+
+## 联系方式
+
+<div class="resume-card">
+
+**邮箱** [chende@wtbu.edu.cn](mailto:chende@wtbu.edu.cn)
+
+</div>
+
+</section>
 
 <!--
 填写对应内容后，将栏目移到注释外即可显示。
 
 ## 教研成果
-
-## 联系方式
 -->
