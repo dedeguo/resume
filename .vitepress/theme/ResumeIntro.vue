@@ -8,9 +8,9 @@ import portrait from '../../assets/大学计算机讲师肖像.png'
       <div class="resume-hero-copy">
         <p class="resume-kicker">教学与工程实践</p>
         <h1 id="resume-name">陈德</h1>
-        <p class="resume-role">武汉工商学院<span class="resume-role-divider" aria-hidden="true"> · </span><span class="resume-role-title">计算机专业专任教师</span></p>
+        <p class="resume-role">武汉工商学院<span class="resume-role-divider" aria-hidden="true"> · </span><span class="resume-role-title">计科专业专任教师</span></p>
         <p class="resume-summary">
-        武汉理工大学计算机科学与技术专业硕士，承担本科课程教学、项目实训、毕业设计与学科竞赛指导。主要从事 AI 辅助软件工程教学与教育智能体应用开发。独立建设《软件开发综合项目实训》课程，研发 CourseMind 课灵，将学生的 AI 协作记录与课程任务、项目提交和教师反馈关联，用于课程过程性评价。
+        承担本科课程教学、项目实训、毕业设计与学科竞赛指导。主要从事 AI 辅助软件工程教学与教育智能体应用开发。独立建设《软件开发综合项目实训》课程，研发 CourseMind 课灵，将学生的 AI 协作记录与课程任务、项目提交和教师反馈关联，用于课程过程性评价。
         </p>
         <div class="resume-actions">
           <a class="resume-action-primary" href="#教学与课程建设">查看教学经历 <span aria-hidden="true">↓</span></a>

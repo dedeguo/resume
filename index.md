@@ -108,6 +108,24 @@ pageClass: resume-page
 
 <article class="resume-card resume-project">
 
+### 面向高中化学的大模型驱动的轻量化2D数字人智能伴学关键技术研究
+
+<ul class="resume-meta" aria-label="项目信息">
+  <li>2025 年度湖北省教育厅科学研究计划指导性项目</li>
+  <li>项目负责人</li>
+  <li>项目编号 B2025244</li>
+  <li>2026 年 6 月获批</li>
+</ul>
+
+主持该项目，面向高中化学课后辅导，研究可在普通教学电脑上运行的 2D 数字人伴学系统，帮助学生理解抽象概念和反应原理。
+
+- **数字人驱动**：研究基于 LivePortrait 的单图驱动与流式推理，重点优化低算力环境下的实时渲染、口型与语音同步及交互延迟。
+- **伴学对话与验证**：拟结合 Qwen3-VL 与高中化学知识库（RAG）提供化学问答和讲解，根据学生情绪调整语气与表情，并在武汉市第四中学开展试点，评估学习效果。
+
+</article>
+
+<article class="resume-card resume-project">
+
 ### CourseMind 课灵｜AI 编程教学工作台
 
 面向《软件开发综合项目实训》等高校课程，研发 CourseMind 课灵，将学生的 AI 编程对话、课程任务和成果提交纳入同一工作台，为教师开展过程性考核提供依据。[Gitee 项目仓库](https://gitee.com/whutcs_chende/coursemind)
